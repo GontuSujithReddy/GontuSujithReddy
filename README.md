@@ -89,6 +89,8 @@ One of my first Collector fixes started with a question. **What happens if a mes
 
 ## 📊 GitHub activity
 
+<a href="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/c9947298aafeb7e6f8dd444fa734b4769976725a/assets/contributions-3d.svg"><img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/c9947298aafeb7e6f8dd444fa734b4769976725a/assets/contributions-3d.svg" width="100%" alt="Animated 3D contribution calendar from 28 December 2025 to 27 December 2026. 154 contributions across 40 active days, with a peak of 16 contributions in one day." /></a>
+
 [Recent pull requests](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+sort%3Aupdated-desc) · [Merged contributions](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Amerged) · [Issues I’ve opened](https://github.com/issues?q=is%3Aissue+author%3AGontuSujithReddy)
 
 ---
