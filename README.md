@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/a757a21d9ee1e69aac0a007af985fbbfaf26d14d/assets/hero.svg" width="100%" alt="Gontu Sujith Reddy — animated developer studio with a floating 3D-style robot." />
+<img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/2a154bd03f2eea288a454f511fb447fdafc498ec/assets/hero.svg" width="100%" alt="Gontu Sujith Reddy — animated developer studio with a floating 3D-style robot." />
 
 <br/>
 
