@@ -77,10 +77,10 @@ One of my first Collector fixes started with a question. **What happens if a mes
 <a href="https://github.com/GontuSujithReddy/TrafficGuard-AI"><b>Explore repository →</b></a>
 </td>
 <td width="50%" valign="top">
-<h3>04 / Git sequencer</h3>
-<p>Proposed a change to how Git handles a fixup when its target commit was skipped during a rebase.</p>
-<p><code>C</code> <code>Git</code> <code>Rebase</code></p>
-<a href="https://github.com/git/git/pull/2465"><b>Git PR #2465 →</b></a> · <a href="https://github.com/gitgitgadget/git/pull/2277">GitGitGadget</a>
+<h3>04 / OTel Integer Overflow</h3>
+<p>Fixed an integer-overflow risk in the Collector's gRPC message-size validation by checking the maximum safe MiB value before converting it to bytes.</p>
+<p><code>Go</code> <code>gRPC</code> <code>Integer Safety</code></p>
+<a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16490"><b>OTel PR #16490 →</b></a> · <a href="https://github.com/open-telemetry/opentelemetry-collector/issues/16498">Issue #16498</a>
 </td>
 </tr>
 </table>
