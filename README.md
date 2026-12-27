@@ -65,7 +65,7 @@ I'm **Gontu Sujith Reddy**, an engineering undergraduate building practical web 
 ## 🧰 Skills & toolkit
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/7d3b7595-a8c2-4952-b05a-10eb77b91d7a" width="100%" alt="3D skills banner. Top row: C, Go and MySQL. Bottom row: Git, GitHub, Linux, Bash and VS Code." />
+<img src="https://github.com/user-attachments/assets/fb25feee-7da7-426e-ade9-af0333f08174" width="100%" alt="3D skills banner. Top row: C, Go, MySQL and OpenTelemetry (OTel). Bottom row: Git, GitHub, Linux, Bash and VS Code." />
 </p>
 
 **Languages I’m learning**
