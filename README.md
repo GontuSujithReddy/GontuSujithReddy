@@ -6,24 +6,47 @@
 
 <img src="./assets/greetings.svg" width="100%" alt="Hello World! Welcome to my developer space — animated lettering and floating 3D cubes." />
 
-**Curious mind. Practical projects. A long-term commitment to craft.**
+**OpenTelemetry Collector contributor · Go · Observability**
 
-Engineering undergraduate · Web applications · Open-source exploration
-
-[Explore projects](#selected-work) · [Open source](#open-source) · [GitHub activity](#github-activity)
+[Collector contributions](#open-source) · [Projects](#selected-work) · [Toolkit](#toolkit) · [Activity](#github-activity)
 
 </div>
 
----
+I'm **Gontu Sujith Reddy**, an engineering undergraduate interested in how infrastructure behaves when something goes wrong. I contribute Go fixes and regression tests to the [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) and build web applications.
 
-## Behind the build
+<a id="open-source"></a>
 
-I'm **Gontu Sujith Reddy**, an engineering undergraduate building practical web applications and exploring open source. My projects focus on everyday needs: sharing community resources, managing inventory, and understanding traffic.
+## 🔭 OpenTelemetry Collector
 
-<table>
-<tr><td width="50%" valign="top"><h3>🔨 What I build</h3><p>Practical web applications shaped around everyday needs, from community resource sharing to inventory workflows.</p></td><td width="50%" valign="top"><h3>🌱 What I am learning</h3><p>C, Go, data structures and algorithms, Linux, Shell scripting, debugging, and automated tests.</p></td></tr>
-<tr><td width="50%" valign="top"><h3>🔍 What I explore</h3><p>How mature open-source projects are tested, reviewed, and improved through thoughtful collaboration.</p></td><td width="50%" valign="top"><h3>🧭 Where I am headed</h3><p>Strong fundamentals, dependable software, and a developer career built through consistent learning.</p></td></tr>
-</table>
+One of my first Collector fixes started with a question. **What happens if a message size fits in an integer in MiB, but overflows when converted to bytes?** I [reported the issue](https://github.com/open-telemetry/opentelemetry-collector/issues/16498) and changed the gRPC configuration check to reject oversized inputs before multiplying.
+
+### Merged contributions
+
+| Area | What changed | Pull request |
+| --- | --- | --- |
+| gRPC configuration | Checked the maximum safe message size before converting MiB to bytes. | [#16490](https://github.com/open-telemetry/opentelemetry-collector/pull/16490) |
+| Schema generation | Fixed namespace matching so `collector-extra` no longer matches `collector` and added a regression test. | [#16509](https://github.com/open-telemetry/opentelemetry-collector/pull/16509) |
+| Collector CLI | Verified with a test that `--set` trims surrounding whitespace and preserves spaces inside values. | [#16638](https://github.com/open-telemetry/opentelemetry-collector/pull/16638) |
+| Release guide | Corrected the remote branch reference to `origin/main` and fixed the v0.166.0 release date. | [#16527](https://github.com/open-telemetry/opentelemetry-collector/pull/16527), [#16508](https://github.com/open-telemetry/opentelemetry-collector/pull/16508) |
+| Documentation | Fixed links to the specification in the identity conflict warnings. | [#16497](https://github.com/open-telemetry/opentelemetry-collector/pull/16497) |
+
+### Recent proposals
+
+- [#16773](https://github.com/open-telemetry/opentelemetry-collector/pull/16773) · Guard against a panic when a Go interface holds a typed nil network address.
+- [#16728](https://github.com/open-telemetry/opentelemetry-collector/pull/16728) · Sort client metadata keys so encoding produces a consistent order.
+- [#16727](https://github.com/open-telemetry/opentelemetry-collector/pull/16727) · Prevent repeated reloads when the configuration watch channel closes.
+
+[All Collector PRs](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy) · [Merged](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Amerged) · [Open](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Aopen)
+
+<a id="toolkit"></a>
+
+## 🧰 Skills & toolkit
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fb25feee-7da7-426e-ade9-af0333f08174" width="100%" alt="3D skills banner. Top row: C, Go, MySQL and OpenTelemetry (OTel). Bottom row: Git, GitHub, Linux, Bash and VS Code." />
+</p>
+
+**Currently learning** · Go concurrency, Linux, networking and how telemetry moves through Collector pipelines.
 
 <a id="selected-work"></a>
 
@@ -54,73 +77,23 @@ I'm **Gontu Sujith Reddy**, an engineering undergraduate building practical web 
 <a href="https://github.com/GontuSujithReddy/TrafficGuard-AI"><b>Explore repository →</b></a>
 </td>
 <td width="50%" valign="top">
-<h3>04 / Open-source journey</h3>
-<p>Learning through real codebases, reproducible bugs, tests, and maintainer feedback. Currently exploring Git's C codebase and contribution process.</p>
-<p><code>C</code> <code>Git</code> <code>Testing</code></p>
-<a href="https://github.com/git/git/pull/2465"><b>View contribution →</b></a>
+<h3>04 / Git sequencer</h3>
+<p>Proposed a change to how Git handles a fixup when its target commit was skipped during a rebase.</p>
+<p><code>C</code> <code>Git</code> <code>Rebase</code></p>
+<a href="https://github.com/git/git/pull/2465"><b>Git PR #2465 →</b></a> · <a href="https://github.com/gitgitgadget/git/pull/2277">GitGitGadget</a>
 </td>
 </tr>
 </table>
-
-## 🧰 Skills & toolkit
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/fb25feee-7da7-426e-ade9-af0333f08174" width="100%" alt="3D skills banner. Top row: C, Go, MySQL and OpenTelemetry (OTel). Bottom row: Git, GitHub, Linux, Bash and VS Code." />
-</p>
-
-**Languages I’m learning**
-
-![C](https://img.shields.io/badge/C-0B1421?style=for-the-badge&logo=c&logoColor=61E7EB)
-![Go](https://img.shields.io/badge/Go-0B1421?style=for-the-badge&logo=go&logoColor=61E7EB)
-
-**Development environment & growing foundations**
-
-![Git](https://img.shields.io/badge/Git-0B1421?style=for-the-badge&logo=git&logoColor=A8B8FF)
-![GitHub](https://img.shields.io/badge/GitHub-0B1421?style=for-the-badge&logo=github&logoColor=A8B8FF)
-![Linux](https://img.shields.io/badge/Linux-0B1421?style=for-the-badge&logo=linux&logoColor=A8B8FF)
-![VS Code](https://img.shields.io/badge/VS_Code-0B1421?style=for-the-badge&logoColor=A8B8FF)
-
-<sub>Actively developing: C programming · DSA · Shell scripting · debugging · automated tests · code review.</sub>
-
-<a id="open-source"></a>
-
-## 🌐 Open source
-
-**Git — sequencer / fixup behavior**
-
-Submitted a pull request addressing fixups when their target was not applied. This is part of my ongoing learning in systems programming and collaborative development.
-
-[Git pull request #2465](https://github.com/git/git/pull/2465) · [GitGitGadget submission #2277](https://github.com/gitgitgadget/git/pull/2277) · [All public pull requests](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy)
-
-<sub>Contribution submissions · Follow the linked discussions for current review status.</sub>
 
 <a id="github-activity"></a>
 
 ## 📊 GitHub activity
 
-<div align="center">
-
-![Followers](https://img.shields.io/github/followers/GontuSujithReddy?style=for-the-badge&label=Followers&color=61E7EB&labelColor=0B1421)
-
-<img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/349f25782935e56544f7cd195549b3ff2213eb75/assets/activity.svg" width="100%" alt="Animated contribution dial and line reveal: August 1, September 17, October 26, November 1st 11. Total 55 contributions across 13 active days. Snapshot on 1 November 2026; not live." />
-
-<sub>Snapshot observed on 1 November 2026, before this design update · Counts are not live; see GitHub’s native activity below for current totals.</sub>
-
-<br/>
-
-<a href="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/f239bf70117d60f4e5f761a8821e71c2f525c42c/assets/contributions-3d.svg" title="Open the animated 3D graph"><img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/f239bf70117d60f4e5f761a8821e71c2f525c42c/assets/contributions-3d.svg" width="100%" alt="3D contribution calendar: 55 contributions across 13 active days, 2 November 2025 to 1 November 2026. Snapshot before this update; not live." /></a>
-
-<sub>Blocks rise on a repeating loop · Click the graph to open the larger animation.</sub>
-
-[View live contribution graph and activity on GitHub](https://github.com/GontuSujithReddy?tab=overview)
-
-</div>
+[Recent pull requests](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+sort%3Aupdated-desc) · [Merged contributions](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Amerged) · [Issues I’ve opened](https://github.com/issues?q=is%3Aissue+author%3AGontuSujithReddy)
 
 ---
 
 <div align="center">
-
-<p>Explore a project, follow the journey, or share an idea.</p>
 
 <img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/5ab593fdaa75b92d010d9d8cc7c812bae8dd0799/assets/footer.svg" width="100%" alt="BUILD. LEARN. EVOLVE. Floating 3D-style words and coding cubes. One commit closer to something extraordinary." />
 
