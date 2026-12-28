@@ -30,11 +30,20 @@ One of my first Collector fixes started with a question. **What happens if a mes
 | Release guide | Corrected the remote branch reference to `origin/main` and fixed the v0.166.0 release date. | [#16527](https://github.com/open-telemetry/opentelemetry-collector/pull/16527), [#16508](https://github.com/open-telemetry/opentelemetry-collector/pull/16508) |
 | Documentation | Fixed links to the specification in the identity conflict warnings. | [#16497](https://github.com/open-telemetry/opentelemetry-collector/pull/16497) |
 
-### Recent proposals
+### Open Collector pull requests
 
+- [#16781](https://github.com/open-telemetry/opentelemetry-collector/pull/16781) · Test how `otelcol --set` handles nulls, numbers, booleans, special characters, Unicode and emoji.
+- [#16777](https://github.com/open-telemetry/opentelemetry-collector/pull/16777) · Check that `--set=key=a=b` preserves the full value `a=b`.
 - [#16773](https://github.com/open-telemetry/opentelemetry-collector/pull/16773) · Guard against a panic when a Go interface holds a typed nil network address.
 - [#16728](https://github.com/open-telemetry/opentelemetry-collector/pull/16728) · Sort client metadata keys so encoding produces a consistent order.
-- [#16727](https://github.com/open-telemetry/opentelemetry-collector/pull/16727) · Prevent repeated reloads when the configuration watch channel closes.
+
+<details>
+<summary>Closed without merging (2)</summary>
+
+- [#16727](https://github.com/open-telemetry/opentelemetry-collector/pull/16727) · Proposed stopping repeated reloads when the configuration watch channel closes.
+- [#16528](https://github.com/open-telemetry/opentelemetry-collector/pull/16528) · Clarified the beta and stable examples for `make push-tags`.
+
+</details>
 
 [All Collector PRs](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy) · [Merged](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Amerged) · [Open](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Aopen)
 
@@ -90,10 +99,10 @@ One of my first Collector fixes started with a question. **What happens if a mes
 ## 📊 GitHub activity
 
 <!-- grfaremove:begin -->
-<a href="./assets/grafana-activity.svg"><img src="./assets/grafana-activity.svg" width="100%" alt="30 Nov to 27 Dec 2026. 37 contributions in 14 active days, peak 10. All-time OpenTelemetry Collector PRs at snapshot time: 6 merged, 3 open, 1 closed without merging." /></a>
+<a href="./assets/grafana-activity.svg"><img src="./assets/grafana-activity.svg" width="100%" alt="30 Nov to 27 Dec 2026. 37 contributions in 14 active days, peak 10. OpenTelemetry Collector totals on 28 Dec 2026 — 6 merged, 4 open, 2 closed without merging." /></a>
 <!-- grfaremove:end -->
 
-<a href="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/c9947298aafeb7e6f8dd444fa734b4769976725a/assets/contributions-3d.svg"><img src="https://raw.githubusercontent.com/GontuSujithReddy/GontuSujithReddy/c9947298aafeb7e6f8dd444fa734b4769976725a/assets/contributions-3d.svg" width="100%" alt="Animated 3D contribution calendar from 28 December 2025 to 27 December 2026. 154 contributions across 40 active days, with a peak of 16 contributions in one day." /></a>
+<a href="./assets/contributions-3d.svg"><img src="./assets/contributions-3d.svg" width="100%" alt="Animated 3D contribution calendar from 28 December 2025 to 27 December 2026. 156 contributions across 40 active days, with a peak of 16 contributions in one day. Collector PRs through 28 December 2026." /></a>
 
 [Recent pull requests](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+sort%3Aupdated-desc) · [Merged contributions](https://github.com/pulls?q=is%3Apr+author%3AGontuSujithReddy+is%3Amerged) · [Issues I’ve opened](https://github.com/issues?q=is%3Aissue+author%3AGontuSujithReddy)
 
