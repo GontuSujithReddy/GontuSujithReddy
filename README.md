@@ -17,6 +17,8 @@ I'm **Gontu Sujith Reddy**, an engineering undergraduate interested in how infra
 <!-- ORGUNDO:begin -->
 ## Open Source Organizations
 
+(contributor)
+
 <p align="center">
   <img src="./assets/cncf-projects-3d.jpg" width="100%" alt="CNCF, the Cloud Native Computing Foundation, above its two featured projects: OpenTelemetry and Prometheus. All three logos are rendered in 3D." />
 </p>
