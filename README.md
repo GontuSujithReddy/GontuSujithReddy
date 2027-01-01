@@ -14,6 +14,18 @@
 
 I'm **Gontu Sujith Reddy**, an engineering undergraduate interested in how infrastructure behaves when something goes wrong. I contribute Go fixes and regression tests to the [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) and build web applications.
 
+<!-- ORGUNDO:begin -->
+## Open Source Organizations
+
+<p align="center">
+  <img src="./assets/cncf-projects-3d.jpg" width="100%" alt="CNCF, the Cloud Native Computing Foundation, above its two featured projects: OpenTelemetry and Prometheus. All three logos are rendered in 3D." />
+</p>
+
+<p align="center">
+  <a href="https://www.cncf.io/">CNCF</a> · <a href="https://opentelemetry.io/">OpenTelemetry</a> · <a href="https://prometheus.io/">Prometheus</a>
+</p>
+<!-- ORGUNDO:end -->
+
 <a id="open-source"></a>
 
 ## 🔭 OpenTelemetry Collector
